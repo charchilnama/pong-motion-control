@@ -32,7 +32,7 @@ This is an AI-powered Pong game that uses real-time hand gesture recognition to 
 
 1. Clone this repository  
 ```bash
-git clone https://github.com/yourusername/pong-motion-control.git
+git clone https://github.com/charchilnama/pong-motion-control.git
 cd pong-motion-control
 ````
 
